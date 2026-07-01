@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SafeKlik Warga Emas - Check Suspicious Item</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="check"
+      data-summary-en="Check Suspicious Message or Number. Choose what you want to check, type or paste it, then press Check Now."
+      data-summary-bm="Semak Mesej atau Nombor Mencurigakan. Pilih apa yang anda mahu semak, taip atau tampal, kemudian tekan Semak Sekarang.">
+
+  <div class="access-bar">
+    <div class="container">
+      <div class="access-group">
+        <button class="access-btn" onclick="increaseTextSize()">A+ Increase Text Size</button>
+        <button class="access-btn" onclick="normalTextSize()">A Normal Text Size</button>
+        <button class="access-btn" onclick="toggleHighContrast()">High Contrast / Kontras Tinggi</button>
+        <button class="access-btn" onclick="readAloud()">🔊 Read Aloud / Baca Suara</button>
+      </div>
+      <div class="lang-group">
+        <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+        <button class="lang-btn" data-lang="bm" onclick="setLanguage('bm')">Bahasa Malaysia</button>
+        <button class="lang-btn" data-lang="zh" onclick="setLanguage('zh')">中文</button>
+        <button class="lang-btn" data-lang="ta" onclick="setLanguage('ta')">தமிழ்</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container brand">
+      <div class="brand-mark">SK</div>
+      <div class="brand-text">
+        <h1>SafeKlik Warga Emas</h1>
+        <p class="tagline">Learn. Check. Ask. Stay Safe. &mdash; Belajar. Semak. Tanya. Kekal Selamat.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">Home<small>Utama</small></a></li>
+        <li><a href="learn.html">Learn<small>Belajar</small></a></li>
+        <li><a href="check.html" class="current">Check Scam<small>Semak Scam</small></a></li>
+        <li><a href="report.html">Report<small>Lapor</small></a></li>
+        <li><a href="caregiver.html">Family Alert<small>Maklum Keluarga</small></a></li>
+        <li><a href="progress.html">Progress<small>Kemajuan</small></a></li>
+        <li><a href="community.html">Community<small>Komuniti</small></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <section class="welcome-panel">
+        <h2>Check Suspicious Message or Number</h2>
+        <h3 style="font-size:1.1rem; color:var(--color-text-soft);">Semak Mesej atau Nombor Mencurigakan</h3>
+        <p class="lang-en-text">Not sure if something is a scam? Let's check together. Stop, check, ask.</p>
+        <p class="lang-bm-text">Tidak pasti sama ada sesuatu itu scam? Mari semak bersama. Berhenti, semak, tanya.</p>
+      </section>
+
+      <section class="panel">
+        <form id="check-form">
+          <div class="form-group">
+            <label>What do you want to check?<br><span class="lang-label">Apa yang anda mahu semak?</span></label>
+            <select id="check-type">
+              <option value="phone">Phone Number / Nombor Telefon</option>
+              <option value="sms">SMS Text / Teks SMS</option>
+              <option value="link">Website Link / Pautan Laman Web</option>
+              <option value="whatsapp">WhatsApp Message / Mesej WhatsApp</option>
+              <option value="bank">Bank Account Number / Nombor Akaun Bank</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Paste or type here<br><span class="lang-label">Tampal atau taip di sini</span></label>
+            <textarea id="check-input" placeholder="Example: 011-1234 5678 or the message text..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-large">
+            Check Now
+            <small>Semak Sekarang</small>
+          </button>
+        </form>
+
+        <p class="demo-note">
+          <span class="lang-en-text">Prototype demo only. In a real system, this would check official scam databases such as SemakMule and related reporting sources.</span><br>
+          <span class="lang-bm-text">Demo prototaip sahaja. Dalam sistem sebenar, semakan akan dibuat melalui pangkalan data rasmi seperti SemakMule dan sumber laporan berkaitan.</span>
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="help-box">
+        <h3>Need Help? / Perlukan Bantuan?</h3>
+        <p class="lang-en-text">Ask nursing home staff or call your family member.</p>
+        <p class="lang-bm-text">Minta bantuan staf pusat jagaan atau hubungi ahli keluarga anda.</p>
+      </div>
+      <p class="footer-links">SafeKlik Warga Emas &mdash; Student Prototype Project 1: Enhancing Cyber Hygiene Awareness Among the Elderly</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SafeKlik Warga Emas - Learn Scam Safety</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="learn"
+      data-summary-en="Learn Scam Safety. Choose a lesson to learn about phone call scams, WhatsApp scams, online banking safety, or parcel scams."
+      data-summary-bm="Belajar Keselamatan Scam. Pilih satu pelajaran untuk belajar tentang scam panggilan telefon, scam WhatsApp, keselamatan perbankan dalam talian, atau scam penghantaran bungkusan.">
+
+  <div class="access-bar">
+    <div class="container">
+      <div class="access-group">
+        <button class="access-btn" onclick="increaseTextSize()">A+ Increase Text Size</button>
+        <button class="access-btn" onclick="normalTextSize()">A Normal Text Size</button>
+        <button class="access-btn" onclick="toggleHighContrast()">High Contrast / Kontras Tinggi</button>
+        <button class="access-btn" onclick="readAloud()">🔊 Read Aloud / Baca Suara</button>
+      </div>
+      <div class="lang-group">
+        <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+        <button class="lang-btn" data-lang="bm" onclick="setLanguage('bm')">Bahasa Malaysia</button>
+        <button class="lang-btn" data-lang="zh" onclick="setLanguage('zh')">中文</button>
+        <button class="lang-btn" data-lang="ta" onclick="setLanguage('ta')">தமிழ்</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container brand">
+      <div class="brand-mark">SK</div>
+      <div class="brand-text">
+        <h1>SafeKlik Warga Emas</h1>
+        <p class="tagline">Learn. Check. Ask. Stay Safe. &mdash; Belajar. Semak. Tanya. Kekal Selamat.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">Home<small>Utama</small></a></li>
+        <li><a href="learn.html" class="current">Learn<small>Belajar</small></a></li>
+        <li><a href="check.html">Check Scam<small>Semak Scam</small></a></li>
+        <li><a href="report.html">Report<small>Lapor</small></a></li>
+        <li><a href="caregiver.html">Family Alert<small>Maklum Keluarga</small></a></li>
+        <li><a href="progress.html">Progress<small>Kemajuan</small></a></li>
+        <li><a href="community.html">Community<small>Komuniti</small></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <section class="welcome-panel">
+        <h2>Learn Scam Safety / Belajar Keselamatan Scam</h2>
+        <p class="lang-en-text">Choose a lesson below. Each one takes only a few minutes. Take your time &mdash; there is no rush.</p>
+        <p class="lang-bm-text">Pilih satu pelajaran di bawah. Setiap satu hanya mengambil masa beberapa minit. Ambil masa anda &mdash; tidak perlu tergesa-gesa.</p>
+      </section>
+
+      <section class="card-grid">
+
+        <div class="lesson-card">
+          <span class="lesson-symbol">☎️</span>
+          <h3>Phone Call Scam<br><span class="lang-bm-text" style="font-size:0.8em;">Scam Panggilan Telefon</span></h3>
+          <p class="lang-en-text">Learn how to spot fake callers pretending to be banks, police, or government officers.</p>
+          <p class="lang-bm-text">Belajar mengenali penipu yang berpura-pura menjadi bank, polis, atau pegawai kerajaan.</p>
+          <p class="lesson-time">⏱ 3 minutes / 3 minit</p>
+          <button class="btn btn-info btn-block" onclick="openLessonModal('lesson-phone')">Start Lesson<small>Mula Belajar</small></button>
+        </div>
+
+        <div class="lesson-card">
+          <span class="lesson-symbol">💬</span>
+          <h3>WhatsApp Scam<br><span class="lang-bm-text" style="font-size:0.8em;">Scam WhatsApp</span></h3>
+          <p class="lang-en-text">Learn how to spot scam messages from strangers on WhatsApp.</p>
+          <p class="lang-bm-text">Belajar mengenali mesej scam daripada orang tidak dikenali di WhatsApp.</p>
+          <p class="lesson-time">⏱ 3 minutes / 3 minit</p>
+          <button class="btn btn-info btn-block" onclick="openLessonModal('lesson-whatsapp')">Start Lesson<small>Mula Belajar</small></button>
+        </div>
+
+        <div class="lesson-card">
+          <span class="lesson-symbol">🏦</span>
+          <h3>Online Banking Safety<br><span class="lang-bm-text" style="font-size:0.8em;">Keselamatan Perbankan Dalam Talian</span></h3>
+          <p class="lang-en-text">Learn how to keep your online banking and TAC/OTP numbers safe.</p>
+          <p class="lang-bm-text">Belajar cara melindungi perbankan dalam talian dan nombor TAC/OTP anda.</p>
+          <p class="lesson-time">⏱ 4 minutes / 4 minit</p>
+          <button class="btn btn-info btn-block" onclick="openLessonModal('lesson-banking')">Start Lesson<small>Mula Belajar</small></button>
+        </div>
+
+        <div class="lesson-card">
+          <span class="lesson-symbol">📦</span>
+          <h3>Parcel Scam<br><span class="lang-bm-text" style="font-size:0.8em;">Scam Penghantaran Bungkusan</span></h3>
+          <p class="lang-en-text">Learn how to spot fake delivery messages asking you to pay a fee.</p>
+          <p class="lang-bm-text">Belajar mengenali mesej penghantaran palsu yang meminta bayaran.</p>
+          <p class="lesson-time">⏱ 3 minutes / 3 minit</p>
+          <button class="btn btn-info btn-block" onclick="openLessonModal('lesson-parcel')">Start Lesson<small>Mula Belajar</small></button>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Lesson Modal -->
+  <div class="modal-overlay" id="lesson-modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeLessonModal()">✕ Close / Tutup</button>
+
+      <div class="lesson-modal-content" id="lesson-phone">
+        <h3>☎️ Phone Call Scam / Scam Panggilan Telefon</h3>
+        <p class="lang-en-text">Someone calls pretending to be from a bank, the police, or a government office. They try to scare you into giving money or personal information.</p>
+        <p class="lang-bm-text">Seseorang menelefon dan berpura-pura menjadi bank, polis, atau pegawai kerajaan. Mereka cuba menakutkan anda supaya memberi wang atau maklumat peribadi.</p>
+        <h4>Warning Signs / Tanda Amaran</h4>
+        <ul class="sign-list">
+          <li class="lang-en-text">Caller says you are in trouble with the law</li>
+          <li class="lang-bm-text">Penelefon berkata anda dalam masalah undang-undang</li>
+          <li class="lang-en-text">Caller asks you to transfer money to a "safe account"</li>
+          <li class="lang-bm-text">Penelefon meminta anda pindahkan wang ke "akaun selamat"</li>
+          <li class="lang-en-text">Caller tells you to keep the call a secret</li>
+          <li class="lang-bm-text">Penelefon menyuruh anda rahsiakan panggilan itu</li>
+        </ul>
+        <h4>Safe Actions / Tindakan Selamat</h4>
+        <ul class="sign-list">
+          <li class="lang-en-text">Hang up and check with your family first</li>
+          <li class="lang-bm-text">Letak telefon dan semak dengan keluarga dahulu</li>
+          <li class="lang-en-text">Never transfer money during the call</li>
+          <li class="lang-bm-text">Jangan pindahkan wang semasa panggilan</li>
+          <li class="lang-en-text">Use "Check Suspicious Message" in SafeKlik</li>
+          <li class="lang-bm-text">Gunakan "Semak Mesej Mencurigakan" dalam SafeKlik</li>
+        </ul>
+        <a href="quiz.html" class="btn btn-primary btn-block">Start Quiz<small>Mula Kuiz</small></a>
+      </div>
+
+      <div class="lesson-modal-content" id="lesson-whatsapp">
+        <h3>💬 WhatsApp Scam / Scam WhatsApp</h3>
+        <p class="lang-en-text">A stranger messages you on WhatsApp asking for money or personal details, often with an urgent story.</p>
+        <p class="lang-bm-text">Orang tidak dikenali menghantar mesej di WhatsApp meminta wang atau maklumat peribadi, selalunya dengan cerita mendesak.</p>
+        <h4>Warning Signs / Tanda Amaran</h4>
+        <ul class="sign-list">
+          <li class="lang-en-text">Unknown person asks for money</li>
+          <li class="lang-bm-text">Orang tidak dikenali meminta wang</li>
+          <li class="lang-en-text">Message says urgent action needed</li>
+          <li class="lang-bm-text">Mesej mengatakan tindakan segera diperlukan</li>
+          <li class="lang-en-text">Link asks for bank details</li>
+          <li class="lang-bm-text">Pautan meminta maklumat bank</li>
+        </ul>
+        <h4>Safe Actions / Tindakan Selamat</h4>
+        <ul class="sign-list">
+          <li class="lang-en-text">Do not click suspicious links</li>
+          <li class="lang-bm-text">Jangan klik pautan mencurigakan</li>
+          <li class="lang-en-text">Call family member before sending money</li>
+          <li class="lang-bm-text">Hubungi ahli keluarga sebelum menghantar wang</li>
+          <li class="lang-en-text">Use "Check Suspicious Message" in SafeKlik</li>
+          <li class="lang-bm-text">Gunakan "Semak Mesej Mencurigakan" dalam SafeKlik</li>
+        </ul>
+        <a href="quiz.html" class="btn btn-primary btn-block">Start Quiz<small>Mula Kuiz</small></a>
+      </div>
+
+      <div class="lesson-modal-content" id="lesson-banking">
+        <h3>🏦 Online Banking Safety / Keselamatan Perbankan Dalam Talian</h3>
+        <p class="lang-en-text">Your TAC/OTP number and banking password are only for you. No bank staff will ever ask for them.</p>
+        <p class="lang-bm-text">Nombor TAC/OTP dan kata laluan perbankan anda hanya untuk anda. Kakitangan bank tidak akan meminta maklumat itu.</p>
+        <h4>Warning Signs / Tanda Amaran</h4>
+        <ul class="sign-list">
+          <li class="lang-en-text">Someone asks for your TAC/OTP number</li>
+          <li class="lang-bm-text">Seseorang meminta nombor TAC/OTP anda</li>
+          <li class="lang-en-text">A message asks you to "verify" your account by clicking a link</li>
+          <li class="lang-bm-text">Mesej meminta anda "sahkan" akaun dengan klik pautan</li>
+          <li class="lang-en-text">Someone calls asking to remotely control your phone</li>
+          <li class="lang-bm-text">Seseorang menelefon meminta kawal telefon anda dari jauh</li>
+        </ul>
+        <h4>Safe Actions / Tindakan Selamat</h4>
+        <ul class="sign-list">
+          <li class="lang-en-text">Never share your TAC/OTP with anyone</li>
+          <li class="lang-bm-text">Jangan kongsi TAC/OTP dengan sesiapa</li>
+          <li class="lang-en-text">Only use the official bank app or website</li>
+          <li class="lang-bm-text">Hanya gunakan aplikasi atau laman web bank rasmi</li>
+          <li class="lang-en-text">Ask family before making any online payment</li>
+          <li class="lang-bm-text">Tanya keluarga sebelum membuat bayaran dalam talian</li>
+        </ul>
+        <a href="quiz.html" class="btn btn-primary btn-block">Start Quiz<small>Mula Kuiz</small></a>
+      </div>
+
+      <div class="lesson-modal-content" id="lesson-parcel">
+        <h3>📦 Parcel Scam / Scam Penghantaran Bungkusan</h3>
+        <p class="lang-en-text">A message says your parcel is stuck and asks you to pay a small fee by clicking a link.</p>
+        <p class="lang-bm-text">Mesej mengatakan bungkusan anda tersekat dan meminta anda bayar yuran kecil dengan klik pautan.</p>
+        <h4>Warning Signs / Tanda Amaran</h4>
+        <ul class="sign-list">
+          <li class="lang-en-text">You did not order anything</li>
+          <li class="lang-bm-text">Anda tidak membuat sebarang pesanan</li>
+          <li class="lang-en-text">Message asks for a small "customs" payment</li>
+          <li class="lang-bm-text">Mesej meminta bayaran "kastam" yang kecil</li>
+          <li class="lang-en-text">Link goes to a strange website</li>
+          <li class="lang-bm-text">Pautan membawa ke laman web yang pelik</li>
+        </ul>
+        <h4>Safe Actions / Tindakan Selamat</h4>
+        <ul class="sign-list">
+          <li class="lang-en-text">Do not click the link</li>
+          <li class="lang-bm-text">Jangan klik pautan itu</li>
+          <li class="lang-en-text">Check directly with the courier company</li>
+          <li class="lang-bm-text">Semak terus dengan syarikat kurier</li>
+          <li class="lang-en-text">Use "Check Suspicious Message" in SafeKlik</li>
+          <li class="lang-bm-text">Gunakan "Semak Mesej Mencurigakan" dalam SafeKlik</li>
+        </ul>
+        <a href="quiz.html" class="btn btn-primary btn-block">Start Quiz<small>Mula Kuiz</small></a>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="help-box">
+        <h3>Need Help? / Perlukan Bantuan?</h3>
+        <p class="lang-en-text">Ask nursing home staff or call your family member.</p>
+        <p class="lang-bm-text">Minta bantuan staf pusat jagaan atau hubungi ahli keluarga anda.</p>
+      </div>
+      <p class="footer-links">SafeKlik Warga Emas &mdash; Student Prototype Project 1: Enhancing Cyber Hygiene Awareness Among the Elderly</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

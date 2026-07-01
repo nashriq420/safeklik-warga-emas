@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SafeKlik Warga Emas - Family Alert</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="caregiver"
+      data-summary-en="Family Alert page. See your linked family member and send them an alert if you need help."
+      data-summary-bm="Halaman Maklum Keluarga. Lihat ahli keluarga yang dihubungkan dan hantar makluman jika anda memerlukan bantuan.">
+
+  <div class="access-bar">
+    <div class="container">
+      <div class="access-group">
+        <button class="access-btn" onclick="increaseTextSize()">A+ Increase Text Size</button>
+        <button class="access-btn" onclick="normalTextSize()">A Normal Text Size</button>
+        <button class="access-btn" onclick="toggleHighContrast()">High Contrast / Kontras Tinggi</button>
+        <button class="access-btn" onclick="readAloud()">🔊 Read Aloud / Baca Suara</button>
+      </div>
+      <div class="lang-group">
+        <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+        <button class="lang-btn" data-lang="bm" onclick="setLanguage('bm')">Bahasa Malaysia</button>
+        <button class="lang-btn" data-lang="zh" onclick="setLanguage('zh')">中文</button>
+        <button class="lang-btn" data-lang="ta" onclick="setLanguage('ta')">தமிழ்</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container brand">
+      <div class="brand-mark">SK</div>
+      <div class="brand-text">
+        <h1>SafeKlik Warga Emas</h1>
+        <p class="tagline">Learn. Check. Ask. Stay Safe. &mdash; Belajar. Semak. Tanya. Kekal Selamat.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">Home<small>Utama</small></a></li>
+        <li><a href="learn.html">Learn<small>Belajar</small></a></li>
+        <li><a href="check.html">Check Scam<small>Semak Scam</small></a></li>
+        <li><a href="report.html">Report<small>Lapor</small></a></li>
+        <li><a href="caregiver.html" class="current">Family Alert<small>Maklum Keluarga</small></a></li>
+        <li><a href="progress.html">Progress<small>Kemajuan</small></a></li>
+        <li><a href="community.html">Community<small>Komuniti</small></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <section class="welcome-panel">
+        <h2>Linked Family Member / Ahli Keluarga Dihubungkan</h2>
+        <p class="lang-en-text">You are not alone. Your family can be notified any time you need help.</p>
+        <p class="lang-bm-text">Anda tidak keseorangan. Keluarga anda boleh dimaklumkan bila-bila masa anda memerlukan bantuan.</p>
+      </section>
+
+      <section class="panel family-card">
+        <div class="family-avatar">A</div>
+        <div>
+          <p style="margin:0;"><strong>Name / Nama:</strong> <span id="family-name">Aina</span></p>
+          <p style="margin:0;"><strong>Relationship / Hubungan:</strong> Daughter / Anak Perempuan</p>
+          <p style="margin:0;"><strong>Phone / Telefon:</strong> <span id="family-phone">012-3456789</span></p>
+          <p style="margin:8px 0 0 0;"><span class="status-tag">Linked / Dihubungkan</span></p>
+        </div>
+      </section>
+
+      <section class="action-grid" style="margin-top:20px;">
+        <button class="btn btn-primary btn-block btn-large" onclick="sendFamilyAlert()">
+          Send Alert to Family
+          <small>Hantar Makluman kepada Keluarga</small>
+        </button>
+        <button class="btn btn-neutral btn-block btn-large" onclick="changeFamilyContact()">
+          Change Family Contact
+          <small>Tukar Kenalan Keluarga</small>
+        </button>
+      </section>
+
+      <div class="confirm-box" id="family-alert-confirm">
+        <h3>✅ Alert Sent / Makluman Dihantar</h3>
+        <p class="lang-en-text">Family alert sent. Your linked family member has been notified.</p>
+        <p class="lang-bm-text">Makluman keluarga telah dihantar. Ahli keluarga anda telah dimaklumkan.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="help-box">
+        <h3>Need Help? / Perlukan Bantuan?</h3>
+        <p class="lang-en-text">Ask nursing home staff or call your family member.</p>
+        <p class="lang-bm-text">Minta bantuan staf pusat jagaan atau hubungi ahli keluarga anda.</p>
+      </div>
+      <p class="footer-links">SafeKlik Warga Emas &mdash; Student Prototype Project 1: Enhancing Cyber Hygiene Awareness Among the Elderly</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

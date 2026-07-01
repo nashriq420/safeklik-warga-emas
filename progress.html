@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SafeKlik Warga Emas - My Progress</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="progress"
+      data-summary-en="My Progress page. See your badges, weekly safety score, completed lessons, and latest quiz score."
+      data-summary-bm="Halaman Kemajuan Saya. Lihat lencana anda, skor keselamatan mingguan, pelajaran yang selesai, dan skor kuiz terkini.">
+
+  <div class="access-bar">
+    <div class="container">
+      <div class="access-group">
+        <button class="access-btn" onclick="increaseTextSize()">A+ Increase Text Size</button>
+        <button class="access-btn" onclick="normalTextSize()">A Normal Text Size</button>
+        <button class="access-btn" onclick="toggleHighContrast()">High Contrast / Kontras Tinggi</button>
+        <button class="access-btn" onclick="readAloud()">🔊 Read Aloud / Baca Suara</button>
+      </div>
+      <div class="lang-group">
+        <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+        <button class="lang-btn" data-lang="bm" onclick="setLanguage('bm')">Bahasa Malaysia</button>
+        <button class="lang-btn" data-lang="zh" onclick="setLanguage('zh')">中文</button>
+        <button class="lang-btn" data-lang="ta" onclick="setLanguage('ta')">தமிழ்</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container brand">
+      <div class="brand-mark">SK</div>
+      <div class="brand-text">
+        <h1>SafeKlik Warga Emas</h1>
+        <p class="tagline">Learn. Check. Ask. Stay Safe. &mdash; Belajar. Semak. Tanya. Kekal Selamat.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">Home<small>Utama</small></a></li>
+        <li><a href="learn.html">Learn<small>Belajar</small></a></li>
+        <li><a href="check.html">Check Scam<small>Semak Scam</small></a></li>
+        <li><a href="report.html">Report<small>Lapor</small></a></li>
+        <li><a href="caregiver.html">Family Alert<small>Maklum Keluarga</small></a></li>
+        <li><a href="progress.html" class="current">Progress<small>Kemajuan</small></a></li>
+        <li><a href="community.html">Community<small>Komuniti</small></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <section class="welcome-panel">
+        <h2>My Progress / Kemajuan Saya</h2>
+        <p class="lang-en-text">You are doing well. Keep learning one small step at a time.</p>
+        <p class="lang-bm-text">Anda sedang membuat kemajuan. Teruskan belajar sedikit demi sedikit.</p>
+      </section>
+
+      <section>
+        <h3 class="section-title">My Badges / Lencana Saya</h3>
+        <div class="card-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="badge-card">
+            <span class="badge-icon">🥉</span>
+            <p><strong>Scam Checker Beginner</strong></p>
+          </div>
+          <div class="badge-card">
+            <span class="badge-icon">💬</span>
+            <p><strong>WhatsApp Safety Learner</strong></p>
+          </div>
+          <div class="badge-card">
+            <span class="badge-icon">⭐</span>
+            <p><strong>Banking Safety Star</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>This Week's Safety Score / Skor Keselamatan Minggu Ini</h3>
+        <p style="font-size:2.2rem; font-weight:bold; color:var(--color-green-dark); margin:8px 0;">80%</p>
+      </section>
+
+      <section class="panel">
+        <h3>Completed Lessons / Pelajaran Selesai</h3>
+        <ul style="font-size:1.05rem; line-height:2;">
+          <li>☎️ Phone Call Scam — <strong style="color:var(--color-green-dark);">Completed / Selesai</strong></li>
+          <li>💬 WhatsApp Scam — <strong style="color:var(--color-green-dark);">Completed / Selesai</strong></li>
+          <li>🏦 Online Banking Safety — <strong style="color:var(--color-blue-dark);">In Progress / Sedang Belajar</strong></li>
+          <li>📦 Parcel Scam — <strong style="color:var(--color-text-soft);">Not Started / Belum Bermula</strong></li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h3>Latest Quiz Score / Skor Kuiz Terkini</h3>
+        <p style="font-size:2.2rem; font-weight:bold; color:var(--color-blue-dark); margin:8px 0;">2 / 3</p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="help-box">
+        <h3>Need Help? / Perlukan Bantuan?</h3>
+        <p class="lang-en-text">Ask nursing home staff or call your family member.</p>
+        <p class="lang-bm-text">Minta bantuan staf pusat jagaan atau hubungi ahli keluarga anda.</p>
+      </div>
+      <p class="footer-links">SafeKlik Warga Emas &mdash; Student Prototype Project 1: Enhancing Cyber Hygiene Awareness Among the Elderly</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

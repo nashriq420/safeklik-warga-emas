@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SafeKlik Warga Emas - Quiz</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="quiz"
+      data-summary-en="Short quiz. Answer three yes or no questions about scam safety."
+      data-summary-bm="Kuiz ringkas. Jawab tiga soalan ya atau tidak tentang keselamatan scam.">
+
+  <div class="access-bar">
+    <div class="container">
+      <div class="access-group">
+        <button class="access-btn" onclick="increaseTextSize()">A+ Increase Text Size</button>
+        <button class="access-btn" onclick="normalTextSize()">A Normal Text Size</button>
+        <button class="access-btn" onclick="toggleHighContrast()">High Contrast / Kontras Tinggi</button>
+        <button class="access-btn" onclick="readAloud()">🔊 Read Aloud / Baca Suara</button>
+      </div>
+      <div class="lang-group">
+        <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+        <button class="lang-btn" data-lang="bm" onclick="setLanguage('bm')">Bahasa Malaysia</button>
+        <button class="lang-btn" data-lang="zh" onclick="setLanguage('zh')">中文</button>
+        <button class="lang-btn" data-lang="ta" onclick="setLanguage('ta')">தமிழ்</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container brand">
+      <div class="brand-mark">SK</div>
+      <div class="brand-text">
+        <h1>SafeKlik Warga Emas</h1>
+        <p class="tagline">Learn. Check. Ask. Stay Safe. &mdash; Belajar. Semak. Tanya. Kekal Selamat.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">Home<small>Utama</small></a></li>
+        <li><a href="learn.html" class="current">Learn<small>Belajar</small></a></li>
+        <li><a href="check.html">Check Scam<small>Semak Scam</small></a></li>
+        <li><a href="report.html">Report<small>Lapor</small></a></li>
+        <li><a href="caregiver.html">Family Alert<small>Maklum Keluarga</small></a></li>
+        <li><a href="progress.html">Progress<small>Kemajuan</small></a></li>
+        <li><a href="community.html">Community<small>Komuniti</small></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <section class="welcome-panel">
+        <h2>Short Quiz / Kuiz Ringkas</h2>
+        <p class="quiz-progress" id="quiz-progress-text">Question 1 of 3 / Soalan 1 daripada 3</p>
+      </section>
+
+      <section class="panel">
+
+        <div class="quiz-question active">
+          <h3 class="lang-en-text">A stranger on WhatsApp asks you to click a link and enter your bank password. Is this safe?</h3>
+          <h3 class="lang-bm-text">Orang tidak dikenali di WhatsApp meminta anda klik pautan dan masukkan kata laluan bank. Adakah ini selamat?</h3>
+          <div class="yn-buttons">
+            <button class="btn btn-primary" onclick="answerQuiz('yes')">Yes<small>Ya</small></button>
+            <button class="btn btn-danger" onclick="answerQuiz('no')">No<small>Tidak</small></button>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <h3 class="lang-en-text">If someone says you must transfer money immediately to avoid police action, should you first check with family or NSRC?</h3>
+          <h3 class="lang-bm-text">Jika seseorang mengatakan anda mesti pindahkan wang segera untuk mengelakkan tindakan polis, patutkah anda semak dahulu dengan keluarga atau NSRC?</h3>
+          <div class="yn-buttons">
+            <button class="btn btn-primary" onclick="answerQuiz('yes')">Yes<small>Ya</small></button>
+            <button class="btn btn-danger" onclick="answerQuiz('no')">No<small>Tidak</small></button>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <h3 class="lang-en-text">Should you share your TAC/OTP number with another person?</h3>
+          <h3 class="lang-bm-text">Patutkah anda berkongsi nombor TAC/OTP dengan orang lain?</h3>
+          <div class="yn-buttons">
+            <button class="btn btn-primary" onclick="answerQuiz('yes')">Yes<small>Ya</small></button>
+            <button class="btn btn-danger" onclick="answerQuiz('no')">No<small>Tidak</small></button>
+          </div>
+        </div>
+
+        <div id="quiz-result-section" style="display:none;">
+          <h2>Your Safety Score / Skor Keselamatan Anda</h2>
+          <p style="font-size:2.2rem; font-weight:bold; color:var(--color-green-dark);" id="quiz-score-text">0 / 3</p>
+          <p class="lang-en-text">Good job. You are learning to stay safe online.</p>
+          <p class="lang-bm-text">Tahniah. Anda sedang belajar untuk kekal selamat dalam talian.</p>
+          <div class="action-grid" style="margin-top:16px;">
+            <button class="btn btn-neutral btn-block" onclick="restartQuiz()">Try Again<small>Cuba Lagi</small></button>
+            <a href="progress.html" class="btn btn-info btn-block">See My Progress<small>Lihat Kemajuan Saya</small></a>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="help-box">
+        <h3>Need Help? / Perlukan Bantuan?</h3>
+        <p class="lang-en-text">Ask nursing home staff or call your family member.</p>
+        <p class="lang-bm-text">Minta bantuan staf pusat jagaan atau hubungi ahli keluarga anda.</p>
+      </div>
+      <p class="footer-links">SafeKlik Warga Emas &mdash; Student Prototype Project 1: Enhancing Cyber Hygiene Awareness Among the Elderly</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

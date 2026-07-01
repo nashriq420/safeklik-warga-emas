@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>SafeKlik Warga Emas - Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="assets/LogoUiTM.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="home"
+  data-summary-en="Welcome to SafeKlik Warga Emas. Here you can learn about scam safety, check a suspicious message, get help if you have been scammed, or alert your family."
+  data-summary-bm="Selamat datang ke SafeKlik Warga Emas. Di sini anda boleh belajar tentang keselamatan scam, menyemak mesej mencurigakan, mendapat bantuan jika anda telah ditipu, atau memaklumkan keluarga anda.">
+
+  <!-- Accessibility & Language Bar -->
+  <div class="access-bar">
+    <div class="container">
+      <div class="access-group">
+        <button class="access-btn" onclick="increaseTextSize()">A+ Increase Text Size</button>
+        <button class="access-btn" onclick="normalTextSize()">A Normal Text Size</button>
+        <button class="access-btn" onclick="toggleHighContrast()">High Contrast / Kontras Tinggi</button>
+        <button class="access-btn" onclick="readAloud()">🔊 Read Aloud / Baca Suara</button>
+      </div>
+      <div class="lang-group">
+        <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+        <button class="lang-btn" data-lang="bm" onclick="setLanguage('bm')">Bahasa Malaysia</button>
+        <button class="lang-btn" data-lang="zh" onclick="setLanguage('zh')">中文</button>
+        <button class="lang-btn" data-lang="ta" onclick="setLanguage('ta')">தமிழ்</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container brand">
+      <div class="brand-mark">SK</div>
+      <div class="brand-text">
+        <h1>SafeKlik Warga Emas</h1>
+        <p class="tagline">Learn. Check. Ask. Stay Safe. &mdash; Belajar. Semak. Tanya. Kekal Selamat.</p>
+      </div>
+    </div>
+    <div class="container fskm-logo-row">
+      <div class="fskm-logo-wrap">
+        <img class="fskm-logo" src="assets/LOGO_FSKM-white_font.png"
+          alt="Faculty of Computer and Mathematical Sciences (FSKM)">
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html" class="current">Home<small>Utama</small></a></li>
+        <li><a href="learn.html">Learn<small>Belajar</small></a></li>
+        <li><a href="check.html">Check Scam<small>Semak Scam</small></a></li>
+        <li><a href="report.html">Report<small>Lapor</small></a></li>
+        <li><a href="caregiver.html">Family Alert<small>Maklum Keluarga</small></a></li>
+        <li><a href="progress.html">Progress<small>Kemajuan</small></a></li>
+        <li><a href="community.html">Community<small>Komuniti</small></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <!-- Welcome -->
+      <section class="welcome-panel">
+        <p class="lang-en-text">Welcome to SafeKlik Warga Emas. We help you learn, check, and report scams step by step.
+          You are not alone &mdash; we are here to help.</p>
+        <p class="lang-bm-text">Selamat datang ke SafeKlik Warga Emas. Kami membantu anda belajar, menyemak dan
+          melaporkan scam secara langkah demi langkah. Anda tidak keseorangan &mdash; kami di sini untuk membantu.</p>
+      </section>
+
+      <!-- Today's Alert -->
+      <section class="alert-box">
+        <h3>📢 Today's Alert / Amaran Hari Ini</h3>
+        <p class="lang-en-text">Be careful of fake parcel delivery SMS asking for payment.</p>
+        <p class="lang-bm-text">Berhati-hati dengan SMS penghantaran palsu yang meminta bayaran.</p>
+      </section>
+
+      <!-- Primary Action -->
+      <section>
+        <a href="learn.html" class="btn btn-primary btn-block btn-huge">
+          Learn Scam Safety
+          <small>Belajar Keselamatan Scam</small>
+        </a>
+      </section>
+
+      <!-- Other Actions -->
+      <section class="action-grid">
+        <a href="check.html" class="btn btn-info btn-large btn-block">
+          Check Suspicious Message / Number
+          <small>Semak Mesej atau Nombor Mencurigakan</small>
+        </a>
+        <a href="report.html" class="btn btn-danger btn-large btn-block">
+          I Think I Have Been Scammed
+          <small>Saya Rasa Saya Telah Ditipu</small>
+        </a>
+        <a href="caregiver.html" class="btn btn-neutral btn-large btn-block">
+          Alert My Family
+          <small>Maklumkan Keluarga Saya</small>
+        </a>
+        <a href="progress.html" class="btn btn-neutral btn-large btn-block">
+          My Progress
+          <small>Kemajuan Saya</small>
+        </a>
+      </section>
+
+      <!-- Emergency -->
+      <section class="emergency-box">
+        <h2>Need urgent help? / Perlukan bantuan segera?</h2>
+        <p class="lang-en-text">Call NSRC 997 immediately if money has been transferred.</p>
+        <p class="lang-bm-text">Hubungi NSRC 997 dengan segera jika wang telah dipindahkan.</p>
+        <button class="btn btn-danger btn-large" onclick="callNSRC()">
+          ☎ Call NSRC 997
+          <small>Hubungi NSRC 997</small>
+        </button>
+      </section>
+
+      <!-- About Prototype -->
+      <section class="about-box">
+        <h3>About This Prototype / Tentang Prototaip Ini</h3>
+        <p class="lang-en-text">SafeKlik Warga Emas is a low-fidelity website prototype designed for elderly residents
+          in a nursing home. It helps users learn about scams, check suspicious messages, take simple quizzes, report
+          scams, and alert family members. It supports cyber hygiene awareness, elderly accessibility, scam checking,
+          learning and quiz, family support, and NSRC 997 reporting awareness.</p>
+        <p class="lang-bm-text">SafeKlik Warga Emas ialah prototaip laman web fideliti rendah untuk warga emas di pusat
+          jagaan. Ia membantu pengguna belajar tentang scam, menyemak mesej mencurigakan, menjawab kuiz ringkas,
+          melaporkan scam dan memaklumkan ahli keluarga. Ia menyokong kesedaran kebersihan siber, kebolehcapaian warga
+          emas, semakan scam, pembelajaran dan kuiz, sokongan keluarga, dan kesedaran pelaporan NSRC 997.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="page-footer">
+    <div class="container">
+      <div class="help-box">
+        <h3>Need Help? / Perlukan Bantuan?</h3>
+        <p class="lang-en-text">Ask nursing home staff or call your family member.</p>
+        <p class="lang-bm-text">Minta bantuan staf pusat jagaan atau hubungi ahli keluarga anda.</p>
+      </div>
+      <p class="footer-links">SafeKlik Warga Emas &mdash; Prototype Project 1: Enhancing Cyber Hygiene Awareness Among
+        the Elderly</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

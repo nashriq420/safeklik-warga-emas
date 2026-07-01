@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SafeKlik Warga Emas - Report to NSRC 997</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="report"
+      data-summary-en="One Tap Report page. Fill in a few simple details and prepare a report to NSRC 997. This is a demo prototype only."
+      data-summary-bm="Halaman Laporan Sekali Tekan. Isi beberapa butiran ringkas dan sediakan laporan kepada NSRC 997. Ini hanya demo prototaip.">
+
+  <div class="access-bar">
+    <div class="container">
+      <div class="access-group">
+        <button class="access-btn" onclick="increaseTextSize()">A+ Increase Text Size</button>
+        <button class="access-btn" onclick="normalTextSize()">A Normal Text Size</button>
+        <button class="access-btn" onclick="toggleHighContrast()">High Contrast / Kontras Tinggi</button>
+        <button class="access-btn" onclick="readAloud()">🔊 Read Aloud / Baca Suara</button>
+      </div>
+      <div class="lang-group">
+        <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+        <button class="lang-btn" data-lang="bm" onclick="setLanguage('bm')">Bahasa Malaysia</button>
+        <button class="lang-btn" data-lang="zh" onclick="setLanguage('zh')">中文</button>
+        <button class="lang-btn" data-lang="ta" onclick="setLanguage('ta')">தமிழ்</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container brand">
+      <div class="brand-mark">SK</div>
+      <div class="brand-text">
+        <h1>SafeKlik Warga Emas</h1>
+        <p class="tagline">Learn. Check. Ask. Stay Safe. &mdash; Belajar. Semak. Tanya. Kekal Selamat.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">Home<small>Utama</small></a></li>
+        <li><a href="learn.html">Learn<small>Belajar</small></a></li>
+        <li><a href="check.html">Check Scam<small>Semak Scam</small></a></li>
+        <li><a href="report.html" class="current">Report<small>Lapor</small></a></li>
+        <li><a href="caregiver.html">Family Alert<small>Maklum Keluarga</small></a></li>
+        <li><a href="progress.html">Progress<small>Kemajuan</small></a></li>
+        <li><a href="community.html">Community<small>Komuniti</small></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <section class="welcome-panel">
+        <h2>One-Tap Report / Laporan Sekali Tekan</h2>
+        <p class="lang-en-text">This is a prototype demo. It does not send a real report. In an emergency, please call NSRC 997 directly.</p>
+        <p class="lang-bm-text">Ini adalah demo prototaip. Ia tidak menghantar laporan sebenar. Dalam kecemasan, sila hubungi NSRC 997 secara terus.</p>
+      </section>
+
+      <section class="panel">
+        <form id="report-form">
+
+          <div class="form-group">
+            <label>Type of scam<br><span class="lang-label">Jenis scam</span></label>
+            <select id="report-type">
+              <option value="phone">Phone number / Nombor telefon</option>
+              <option value="message">Message / Mesej</option>
+              <option value="bank">Bank account / Akaun bank</option>
+              <option value="link">Website link / Pautan laman web</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Phone number / message / bank account / link<br><span class="lang-label">Nombor telefon / mesej / akaun bank / pautan</span></label>
+            <textarea placeholder="Paste or type the details here / Tampal atau taip butiran di sini"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>What happened?<br><span class="lang-label">Apa yang berlaku?</span></label>
+            <textarea placeholder="Tell us what happened, in your own words / Ceritakan apa yang berlaku"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Was money transferred?<br><span class="lang-label">Adakah wang telah dipindahkan?</span></label>
+            <div class="radio-options">
+              <label><input type="radio" name="money-transferred" value="yes"> Yes / Ya</label>
+              <label><input type="radio" name="money-transferred" value="no" checked> No / Tidak</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Amount lost, if any<br><span class="lang-label">Jumlah kerugian, jika ada</span></label>
+            <input type="text" placeholder="RM 0.00">
+          </div>
+
+          <div class="form-group">
+            <label>Contact number<br><span class="lang-label">Nombor telefon untuk dihubungi</span></label>
+            <input type="tel" placeholder="012-3456789">
+          </div>
+
+          <button type="submit" class="btn btn-danger btn-block btn-large">
+            Prepare Report to NSRC 997
+            <small>Sediakan Laporan kepada NSRC 997</small>
+          </button>
+
+        </form>
+
+        <div class="confirm-box" id="report-confirm-box">
+          <h3>✅ Report Prepared / Laporan Disediakan</h3>
+          <p class="lang-en-text">Report summary prepared. Please call NSRC 997 immediately if money has been transferred.</p>
+          <p class="lang-bm-text">Ringkasan laporan telah disediakan. Sila hubungi NSRC 997 dengan segera jika wang telah dipindahkan.</p>
+          <div id="report-emergency-extra" style="display:none; margin-top:12px;">
+            <button class="btn btn-danger btn-block" onclick="callNSRC()">☎ Call NSRC 997<small>Hubungi NSRC 997</small></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="emergency-box">
+        <p class="lang-en-text">If you have transferred money, call NSRC 997 immediately.</p>
+        <p class="lang-bm-text">Jika anda telah memindahkan wang, hubungi NSRC 997 dengan segera.</p>
+        <button class="btn btn-danger btn-large" onclick="callNSRC()">☎ Call NSRC 997<small>Hubungi NSRC 997</small></button>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="help-box">
+        <h3>Need Help? / Perlukan Bantuan?</h3>
+        <p class="lang-en-text">Ask nursing home staff or call your family member.</p>
+        <p class="lang-bm-text">Minta bantuan staf pusat jagaan atau hubungi ahli keluarga anda.</p>
+      </div>
+      <p class="footer-links">SafeKlik Warga Emas &mdash; Student Prototype Project 1: Enhancing Cyber Hygiene Awareness Among the Elderly</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
